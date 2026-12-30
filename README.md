@@ -2,7 +2,7 @@
 
   <h1>Hi there, I'm Mohit Rathwa 👋</h1>
   
-  <p><b>B.Tech @ IIIT Allahabad | AI Systems & Backend Engineering | Competitive Programmer</b></p>
+  <p><b>Software Engineering · Backend &amp; AI Systems · IIIT Allahabad 2027</b></p>
 
   <a href="https://linkedin.com/in/mohit-rathwa-937693242/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -19,44 +19,56 @@
 
 </div>
 
-<br/>
+I’m a final-year Electronics and Communication Engineering student at IIIT Allahabad. I build APIs, full-stack applications and AI tools. I’m especially interested in what happens when a request is ambiguous, two users update the same cart, or a document can’t support an answer.
 
----
+## Featured projects
 
-## About me
+### [Twiggy Genie](https://github.com/mohit-rathwa/twiggy-genie) · [Demo](https://twiggy-genie-production-4ad187d5.up.railway.app) · [Architecture](https://github.com/mohit-rathwa/twiggy-genie/blob/main/ARCHITECTURE.md)
+A simulated food ordering service with **8 MCP tools** and a catalog of **3,000 dishes**. Python checks dietary restrictions and order confirmations independently of Gemini. The rule-based planner passed **35 of 40** intent cases and **16 of 16** adversarial safety checks.
 
-Final-year B.Tech ECE student at IIIT Allahabad (2027), interested in building reliable LLM agents, retrieval systems and scalable backend services.
+`Python` `FastAPI` `FastMCP` `SQLite` `Docker`
 
-- LeetCode Knight | Max rating 1942 | Top 5% | 660+ problems across coding platforms
-- Selected for Amazon ML Summer School 2026
-- Focus: tool calling, MCP, context engineering, agent evaluations and backend reliability
+### [InterviewAI](https://github.com/mohit-rathwa/mock-interview-ai) · [Demo](https://mock-interview-ai-tan.vercel.app/)
+Upload a resume and a job description to generate practice questions, model answers and a study plan. The app stores interview reports and exports PDFs.
 
-## Featured engineering projects
+`React` `Node.js` `Express` `MongoDB` `Gemini`
 
-| Project | Engineering highlights | Links |
-|---|---|---|
-| **Twiggy Genie** | Hybrid Gemini agent, 8 MCP tools, multi-turn state, safety gates and SQLite WAL. README reports 64 regression tests and 35/40 deterministic intent evaluations. | [Code](https://github.com/mohit-rathwa/twiggy-genie) · [Demo](https://twiggy-genie-production-4ad187d5.up.railway.app) |
-| **DocTrace** | Multimodal document QA, hybrid retrieval, selective OCR, evidence validation and a reproducible 25-question benchmark. | [Code](https://github.com/mohit-rathwa/doctrace) |
-| **IntentGuard** | Intent-aware coding agent verification, OpenAPI contracts, isolated regression tests and bounded repair with Git rollback. | [Code](https://github.com/mohit-rathwa/intentguard) |
-| **Local SLM Benchmark** | Local model inference, structured output validation and resource profiling. | [Code](https://github.com/mohit-rathwa/local-slm-benchmark) |
-| **InterviewAI** | Resume-contextualized interview generation using Gemini and a full-stack web application. | [Code](https://github.com/mohit-rathwa/mock-interview-ai) · [Demo](https://mock-interview-ai-tan.vercel.app/) |
+### [DocTrace](https://github.com/mohit-rathwa/doctrace) · [Evaluation questions](https://github.com/mohit-rathwa/doctrace/blob/main/evaluation/questions.json)
+Ask questions about PDFs and inspect the exact page region behind each answer. DocTrace joins tables across pages, checks citations and flags insufficient evidence. A 25-question benchmark covers four document layouts.
 
-**Evaluation notes:** Twiggy Genie's reported intent benchmark uses deterministic mode; live Gemini evaluation requires API configuration. DocTrace's live LLM benchmark results are pending.
+`Python` `FastAPI` `BM25` `OCR` `SQLite`
 
-## Technical stack
+## More projects
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, C++, C, JavaScript, SQL |
-| AI systems | Gemini API, FastMCP, RAG, function calling, Pydantic, Ollama |
-| Backend & frontend | FastAPI, REST APIs, Node.js, Express, React |
-| Data & infrastructure | PostgreSQL, SQLite, MongoDB, Redis, Celery, Docker, Git, Linux |
-| Reliability | Pytest, structured outputs, regression testing, evaluation harnesses |
+| AI and developer tools | What I built |
+| --- | --- |
+| [IntentGuard](https://github.com/mohit-rathwa/intentguard) | Tracks changing requirements and tests coding agents against OpenAPI contracts. |
+| [Local SLM Benchmark](https://github.com/mohit-rathwa/local-slm-benchmark) | Compares speed, output quality and resource use across three local language models. |
+| [CentrAlign Operator](https://github.com/mohit-rathwa/centr-align-operator) | Turns invoice instructions into verified accounts-payable records with policy checks. |
+| [Think9 DecisionOS](https://github.com/mohit-rathwa/think9-decisionos) | Uses specialized agents to gather evidence for business decisions. |
+| [Traffic Vision](https://huggingface.co/spaces/trafficvision-team/trafficvision-ai) | Detects traffic violations in video and reads number plates using OCR. |
+| [CookMate](https://github.com/mohit-rathwa/CookMate_YourVoiceAssistance) | A voice assistant for hands-free cooking. |
 
-## Competitive programming
+| Web, data and interactive projects | What to explore |
+| --- | --- |
+| AgriFlow · Research prototype | Agricultural market prices, arrivals and crash-risk modelling. |
+| [Sabziwise](https://sabziwise-farmfresh-at-urdoorstep.lovable.app) | Farm produce catalog and ordering workflow. |
+| [IIITA Night Escape](https://github.com/mohit-rathwa/iiita-night-escape) | A 3D campus explorer and stealth game set at IIIT Allahabad. |
+| [Kharcha Dekho](https://github.com/mohit-rathwa/expense-tracker) | Personal expense tracking and budget analysis with Streamlit. |
+| [Restaurant Management System](https://github.com/mohit-rathwa/Restaurant-Management-System) | Restaurant operations project. |
+| [Task Tracker](https://github.com/mohit-rathwa/Task_Tracker_WebApp) | Small web app for tracking tasks. |
+| [DSA Revision](https://github.com/mohit-rathwa/DSA_Revision_Daily) | My data structures and algorithms practice. |
 
-[LeetCode — Knight](https://leetcode.com/u/mohit_2722/) · Max rating 1942 · Top 5%
+## Technologies
 
-## Connect
+**Languages** &nbsp; C++ · Python · JavaScript · C · SQL  
+**Web** &nbsp; React · Node.js · Express · FastAPI · REST APIs  
+**Data and infrastructure** &nbsp; PostgreSQL · MongoDB · SQLite · Redis · Celery · Docker · Linux  
+**AI and testing** &nbsp; Gemini · FastMCP · Ollama · XGBoost · Pydantic · pytest
 
-[LinkedIn](https://linkedin.com/in/mohit-rathwa-937693242/) · [Email](mailto:mohitrathwa2701@gmail.com)
+## Competitive programming and highlights
+
+- [LeetCode Knight](https://leetcode.com/u/mohit_2722/) · Peak rating **1942** · Global rank **610** in Biweekly Contest 198
+- **660+ problems** solved across LeetCode, Codeforces and CodeChef
+- Selected for **Amazon ML Summer School 2026**
+- Semifinalist at **Flipkart GridLock 2.0** and **Adobe GenSolve 2025**
